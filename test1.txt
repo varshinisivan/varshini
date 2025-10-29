@@ -1,0 +1,5 @@
+cd C:\Users\A\Desktop\git\varshini
+git add .
+git commit -m "Added readme and test1 files"
+git push
+
